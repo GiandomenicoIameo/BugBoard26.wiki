@@ -1,0 +1,1 @@
+_Uno Stakeholer, in tale contesto software, possono essere chiamati anche **“Visitatori del sistema**”._
